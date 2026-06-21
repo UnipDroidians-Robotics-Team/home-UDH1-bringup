@@ -133,3 +133,11 @@ ros2 launch udh1_bringup gazebo.launch.py
 As alterações devem seguir o fluxo de branches, commits e Pull Requests definido no `CONTRIBUTING.md` da organização.
 
 Não faça alterações diretamente na branch `main`.
+
+## Repositórios relacionados
+
+- [`home-UDH1-guide`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-guide.git)
+- [`home-UDH1-firmware`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-firmware.git)
+- [`home-UDH1-navigation`]()
+- [`home-UDH1-teleop`]()
+- [`home-UDH1-description`]()
