@@ -1,7 +1,7 @@
 # home-UDH1-bringup
 
 > [!IMPORTANT]
-> Antes de clonar ou utilizar este repositório, leia obrigatoriamente o repositório [`home-UDH1-guide`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-guide.git).
+> Antes de clonar ou utilizar este repositório, leia obrigatoriamente o repositório [`home-UDH1-guide`](ttps://github.com/UnipDroidians-Robotics-Team/home-UDH1-guide.git).
 >
 > O guia contém a estrutura correta do workspace, a configuração do ambiente e as instruções necessárias para trabalhar com a plataforma UDH1.
 >
@@ -138,6 +138,6 @@ Não faça alterações diretamente na branch `main`.
 
 - [`home-UDH1-guide`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-guide.git)
 - [`home-UDH1-firmware`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-firmware.git)
-- [`home-UDH1-navigation`]()
-- [`home-UDH1-teleop`]()
-- [`home-UDH1-description`]()
+- [`home-UDH1-navigation`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-navigation.git)
+- [`home-UDH1-teleop`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-teleop.git)
+- [`home-UDH1-description`](https://github.com/UnipDroidians-Robotics-Team/home-UDH1-description.git)
